@@ -9,3 +9,5 @@ Token Guard is a free, open-source desktop app that routes, tracks, and budgets 
 - **Source:** [github.com/QQSHI13/tokenguard](https://github.com/QQSHI13/tokenguard)
 
 Full documentation lives in the sidebar (and inside the app, in the Docs tab).
+
+**中文文档**见侧边栏「文档（中文）」一节。
